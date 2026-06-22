@@ -10,7 +10,7 @@
 
 ## 🎯 Objective
 
-Build a **reusable, production-ready machine learning pipeline** using scikit-learn's `Pipeline` API to predict customer churn on the Telco dataset. The pipeline covers end-to-end preprocessing, model training, hyperparameter tuning via `GridSearchCV`, and export using `joblib` — ready to drop into any production environment.
+Build a **reusable, production-ready machine learning pipeline** using scikit-learn's `Pipeline` API to predict customer churn on the Telco dataset. The pipeline covers end-to-end preprocessing, model training, hyperparameter tuning via `GridSearchCV`, and export using `joblib`.
 
 ---
 
